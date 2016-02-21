@@ -34,3 +34,5 @@ You're en route to meet Brigadier Valentine, a contracted higher-up who wants
 you join him in investigating the port town. It seems he ran into trouble. As of
 now, your comrades and you have just left the city of Ghava by train; you expect
 to reach Jadsworth by the end of the day.
+
+![Wisholm](http://i.imgur.com/oeEgYma.jpg)
