@@ -36,3 +36,5 @@ now, your comrades and you have just left the city of Ghava by train; you expect
 to reach Jadsworth by the end of the day.
 
 ![Wisholm](http://i.imgur.com/oeEgYma.jpg)
+![Left](http://i.imgur.com/yMqErgn.png)
+![Right](http://i.imgur.com/IxjlMHq.png)
