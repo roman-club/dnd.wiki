@@ -32,9 +32,11 @@ the Oblica's reach doesn't stretch that far into the ocean.
 
 You're en route to meet Brigadier Valentine, a contracted higher-up who wants
 you join him in investigating the port town. It seems he ran into trouble. As of
-now, your comrades and you have just left the city of Ghava by train; you expect
+now, your comrades and you have just left the city of Ghava by train. You expect
 to reach Jadsworth by the end of the day.
 
 ![Wisholm](http://i.imgur.com/oeEgYma.jpg)
 ![Left](http://i.imgur.com/yMqErgn.png)
 ![Right](http://i.imgur.com/IxjlMHq.png)
+
+# Allowed Character Classes
