@@ -1,4 +1,5 @@
 # Welcome to Wisholm
+[Character Creation](https://github.com/roman-club/dnd/wiki/Character-Creation)
 
 200 years ago, the Heterotopian plague swept across humanity. The plague killed
 hundreds of thousands. There was no cure--humanity was coming to an end.
@@ -38,5 +39,3 @@ to reach Jadsworth by the end of the day.
 ![Wisholm](http://i.imgur.com/oeEgYma.jpg)
 ![Left](http://i.imgur.com/yMqErgn.png)
 ![Right](http://i.imgur.com/IxjlMHq.png)
-
-# Allowed Character Classes
