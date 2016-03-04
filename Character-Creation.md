@@ -12,7 +12,7 @@ As it stands, you can play as any of the built-in DnD races, _provided_ you just
 Of course, your race doesn't matter that much in combat. It usually just gives you a few extra perks here and there, especially in skill checks. Be careful if you go for a small race though, cause you'll be stuck moving at 2/3 the speed of the average human.
 
 ## Classes
-Your class is what _really_ matters in combat. Your class is the most defining part of your character: it decides the role you'll play in the campaign. Base DnD 3.5 defines 12 standard classes, and you can play as any of them.
+Your class is what _really_ matters in combat. Your class is the most defining part of your character: it decides the role you'll play in the campaign. Base DnD 3.5 defines 11 standard classes, and you can play as any of them.
 
 ### Base Classes
 - [Barbarian](http://www.d20srd.org/srd/classes/barbarian.htm)
